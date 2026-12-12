@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sanr-info",
+  "version": "0.2.1",
+  "name": "Sanr Info",
+  "description": "查询服务端 JVM 参数与型号；运行时调整并持久化 manageable -XX 参数；导出启动脚本。",
+  "authors": [
+    "Ansanr"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ansanr.info.SanrInfo",
+      "com.ansanr.info.SanrVmCommand"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=26.2 <26.3",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
